@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — VerseDaily AI</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 720px; margin: 0 auto; padding: 40px 20px; color: #2b2152; background: #faf7f0; line-height: 1.65; }
+  h1 { font-size: 24px; }
+  h2 { font-size: 17px; margin-top: 28px; }
+  .updated { color: #6b6480; font-size: 13px; }
+</style>
+</head>
+<body>
+  <h1>Privacy Policy — VerseDaily AI</h1>
+  <p class="updated">Last updated: 22 December 2026</p>
+
+  <p>VerseDaily AI ("the extension") is a Chrome extension that displays a daily Bible verse and an optional AI-generated devotional reflection. This policy explains exactly what data the extension does and does not handle.</p>
+
+  <h2>What the extension does on-device</h2>
+  <p>The daily verse is selected from a static list bundled inside the extension. No network request is made to fetch verse text. When you use the AI reflection feature, the reflection is generated entirely on your device using Chrome's built-in Gemini Nano model (the Prompt API). The verse text, the generated reflection, and any related processing never leave your browser and are never transmitted to VerseDaily AI, its developer, or any third party.</p>
+
+  <h2>What is stored locally</h2>
+  <p>The extension uses Chrome's local storage, on your device only, to remember: which plan tier you're on (via ExtensionPay, described below), your settings (preferred verse theme, reflection style and daily reminder time), the verses you choose to save, your daily streak count, cached copies of AI reflections you've already generated (so they load instantly instead of regenerating), the date the extension was installed, whether trial reminders have already been shown, and the date you last dismissed the optional Sunday support card. You can remove saved verses and clear cached reflections at any time from the settings page. None of this local data is readable by the developer.</p>
+
+  <h2>Payments — ExtensionPay</h2>
+  <p>Subscription and one-time payments are processed by a third-party service, ExtensionPay (extensionpay.com). When you choose to subscribe, ExtensionPay's checkout page opens in a new browser tab, and payment details are handled directly by ExtensionPay and its payment processor (Stripe) — the extension itself never sees or stores your card details. ExtensionPay shares back only your plan status (e.g., whether you've paid and which plan) so the extension can unlock the relevant features. See ExtensionPay's own privacy policy at <a href="https://extensionpay.com">extensionpay.com</a> for details of their data handling.</p>
+
+  <h2>Optional voluntary contributions — Stripe</h2>
+  <p>If you choose to make an optional voluntary contribution via a "Support VerseDaily" link in the extension or on this website, Stripe's hosted checkout page opens in a new browser tab, and payment details are entered directly with Stripe; VerseDaily never sees or stores your card details.</p>
+
+  <h2>No analytics, no tracking, no ads</h2>
+  <p>The extension does not use analytics services, advertising networks, or any form of behavioral tracking. It does not collect browsing history, does not read or modify the content of any webpage, and requests no host permissions.</p>
+
+  <h2>Permissions</h2>
+  <p>The extension requests three permissions and no website access:</p>
+  <ul>
+    <li><code>storage</code> &mdash; remembers your plan status, settings, saved verses, streak, cached reflections and reminder state on your device. Also required by the ExtensionPay library.</li>
+    <li><code>alarms</code> &mdash; schedules the one-time trial reminder and trial-ended notice, and, only if you switch it on, your daily verse reminder.</li>
+    <li><code>notifications</code> &mdash; shows those two trial messages and, only if you switch it on, one daily verse notification at your chosen time. No marketing or re-engagement notifications are sent.</li>
+  </ul>
+  <p>The extension also loads a small script on <code>extensionpay.com</code> pages only, so it can learn that your payment or trial completed. It does not read any other website.</p>
+
+  <h2>Children's privacy</h2>
+  <p>The extension does not knowingly collect personal information from anyone, including children, because it does not collect personal information at all.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes, the updated version will be posted at this URL with a revised "Last updated" date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy can be directed via the developer's GitHub profile: <a href="https://github.com/darkmessiah0071">github.com/darkmessiah0071</a>.</p>
+</body>
+</html>
