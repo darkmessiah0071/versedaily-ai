@@ -13,7 +13,7 @@
 </head>
 <body>
   <h1>Privacy Policy — VerseDaily AI</h1>
-  <p class="updated">Last updated: 31 December 2026</p>
+  <p class="updated">Last updated: 1 January 2027</p>
 
   <p>VerseDaily AI ("the extension") is a Chrome extension that displays a daily Bible verse and an optional AI-generated devotional reflection. This policy explains exactly what data the extension does and does not handle.</p>
 
@@ -21,7 +21,7 @@
   <p>The daily verse is selected from a static list bundled inside the extension. No network request is made to fetch verse text. When you use the AI reflection feature, the reflection is generated entirely on your device using Chrome's built-in Gemini Nano model (the Prompt API). The verse text, the generated reflection, and any related processing never leave your browser and are never transmitted to VerseDaily AI, its developer, or any third party.</p>
 
   <h2>What is stored locally</h2>
-  <p>The extension uses Chrome's local storage, on your device only, to remember: which plan tier you're on (via ExtensionPay, described below), your settings (preferred verse theme, reflection style and daily reminder time), the verses you choose to save, your daily streak count, cached copies of AI reflections you've already generated (so they load instantly instead of regenerating), the date the extension was installed, whether trial reminders have already been shown, and the date you last dismissed the optional Sunday support card. You can remove saved verses and clear cached reflections at any time from the settings page. None of this local data is readable by the developer.</p>
+  <p>The extension uses Chrome's local storage, on your device only, to remember: which plan tier you're on (via ExtensionPay, described below), your settings (preferred verse theme, reflection style and daily reminder time), the verses you choose to save, your daily streak count, cached copies of AI reflections you've already generated (so they load instantly instead of regenerating), the date the extension was installed, and the date you last dismissed the optional Sunday support card. You can remove saved verses and clear cached reflections at any time from the settings page. None of this local data is readable by the developer.</p>
 
   <h2>Payments — ExtensionPay</h2>
   <p>Subscription and one-time payments are processed by a third-party service, ExtensionPay (extensionpay.com). When you choose to subscribe, ExtensionPay's checkout page opens in a new browser tab, and payment details are handled directly by ExtensionPay and its payment processor (Stripe) — the extension itself never sees or stores your card details. ExtensionPay shares back only your plan status (e.g., whether you've paid and which plan) so the extension can unlock the relevant features. See ExtensionPay's own privacy policy at <a href="https://extensionpay.com">extensionpay.com</a> for details of their data handling.</p>
@@ -36,10 +36,10 @@
   <p>The extension requests three permissions and no website access:</p>
   <ul>
     <li><code>storage</code> &mdash; remembers your plan status, settings, saved verses, streak, cached reflections and reminder state on your device. Also required by the ExtensionPay library.</li>
-    <li><code>alarms</code> &mdash; schedules the one-time trial reminder and trial-ended notice, and, only if you switch it on, your daily verse reminder.</li>
-    <li><code>notifications</code> &mdash; shows those two trial messages and, only if you switch it on, one daily verse notification at your chosen time. No marketing or re-engagement notifications are sent.</li>
+    <li><code>alarms</code> &mdash; schedules your daily verse reminder, only if you switch it on.</li>
+    <li><code>notifications</code> &mdash; shows, only if you switch it on, one daily verse notification at your chosen time. No marketing or re-engagement notifications are sent.</li>
   </ul>
-  <p>The extension also loads a small script on <code>extensionpay.com</code> pages only, so it can learn that your payment or trial completed. It does not read any other website.</p>
+  <p>The extension also loads a small script on <code>extensionpay.com</code> pages only, so it can learn that your payment completed. It does not read any other website.</p>
 
   <h2>Children's privacy</h2>
   <p>The extension does not knowingly collect personal information from anyone, including children, because it does not collect personal information at all.</p>

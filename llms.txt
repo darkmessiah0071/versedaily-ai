@@ -6,7 +6,7 @@
 - Category: Chrome browser extension, Christian devotional / productivity
 - Platform: Google Chrome (Manifest V3), minimum Chrome 116
 - Privacy: no network calls for verse text; AI reflections run on-device; no analytics or ad tracking
-- Pricing: the daily verse is always available; a 3-day trial unlocks AI reflections, themes, reflection styles and unlimited saved verses; paid plans are $4.99/month, $29.99/year, or $59.99 one-time (lifetime)
+- Pricing: the daily verse is always available; Premium unlocks AI reflections, themes, reflection styles and unlimited saved verses; Basic is free, and paid plans are $4.99/month, $29.99/year, or $59.99 one-time (lifetime)
 - Developer: darkmessiah0071 (GitHub)
 
 - Features: themed KJV verses, three reflection styles, saved verses, shareable verse image, daily streak, optional daily reminder, light and dark mode
